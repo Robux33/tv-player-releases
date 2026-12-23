@@ -11,7 +11,11 @@ Descargas de TV Player para Android TV y TV Box.
 
 ## Instalar con Downloader
 
-Escribe esta dirección en Downloader; siempre baja la última versión:
+Escribe este código en Downloader; siempre baja la última versión:
+
+**`7570814`**
+
+Si el código no funciona, escribe esta dirección:
 
 `github.com/Robux33/tv-player-releases/releases/latest/download/TVPlayer.apk`
 
@@ -19,7 +23,7 @@ Escribe esta dirección en Downloader; siempre baja la última versión:
 
 1. Descarga el archivo en el dispositivo y ábrelo.
 2. Si Android lo pide, permite instalar aplicaciones de esta fuente.
-3. Abre TV Player y escribe el servidor, el usuario y la contraseña que te ha dado tu proveedor.
+3. Abre TV Player y elige el servidor y escribe el usuario y la contraseña que te ha dado tu proveedor.
 
 La aplicación avisa cuando hay una versión nueva.
 
