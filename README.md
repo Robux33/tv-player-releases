@@ -6,8 +6,14 @@ Descargas de TV Player para Android TV y TV Box.
 
 ## Qué archivo elegir
 
-- `TVPlayer-v….apk`: televisores, TV Box, Fire TV y móviles.
-- `TVPlayer-v…-x86_64.apk`: solo para emuladores de PC como LDPlayer.
+- `TVPlayer.apk`: televisores, TV Box, Fire TV y móviles.
+- `TVPlayer-x86_64.apk`: solo para emuladores de PC como LDPlayer.
+
+## Instalar con Downloader
+
+Escribe esta dirección en Downloader; siempre baja la última versión:
+
+`github.com/Robux33/tv-player-releases/releases/latest/download/TVPlayer.apk`
 
 ## Instalar
 
