@@ -1,0 +1,24 @@
+{
+  "servers": [
+    "http://nuevo.matador.click:80",
+    "http://epsilon.proxy-pass.xyz",
+    "http://kappa.proxy-pass.xyz",
+    "http://zeta.proxy-pass.xyz",
+    "http://nettv.cx",
+    "http://nettv.cx:8000",
+    "http://play-plus.net",
+    "http://play-plus.net:8000",
+    "http://nettv.dns24.pro:8000",
+    "http://nexon.flixip.vip",
+    "http://live.flixip.vip",
+    "http://live.nettv.icu",
+    "http://nettv.newhost.icu",
+    "http://nexon-tv.org:8000",
+    "http://nexon.cloud-f-proxy.xyz",
+    "http://url.nexon.pro:8000",
+    "http://10.rohs.lol",
+    "http://smarterstv.xyz",
+    "http://vince.myurl.best"
+  ],
+  "retired": []
+}
